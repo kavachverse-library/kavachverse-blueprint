@@ -3,6 +3,18 @@ Har Yatra Surakshit, Har Kitab Saath
 
 Blueprint Locked - Version 2.0 - Sense Shield + Van Kavach Included.
 
+Clause 5 — Leadership
+
+Founder & Overall Leadership: Satish Puthran — Vision, mission, final decisions for KavachVerse, Van-Kavach, Sense-Shield & Library.
+
+Design & Brand Leadership: Munazza Khan — Responsible for all KavachVerse, Van-Kavach & Sense-Shield logos, brand identity, and visual standards. All logo usage must follow her approved designs. No logo to be changed without her approval.
+
+Clause 7 — Support / Resources
+
+People: Satish Puthran (Founder), Munazza Khan (Design & Brand Lead).
+
+Creative Resources: Munazza Khan — Provides official logos, poster designs & brand assets for KavachVerse. Her designs are the single source of truth for all public posts, app UI & library branding.
+
 <p align="center">
   <img src="assets/logos/kavachverse.png" width="220" />
   <img src="assets/logos/senseshield.png" width="220" />
