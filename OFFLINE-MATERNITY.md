@@ -1,13 +1,13 @@
 KAVACHVERSE — OFFLINE + MATERNITY KAVACH
-Step-by-step — Helps someone even with 0% signal
+<br>Step-by-step — Helps someone even with 0% signal
 
 PRINCIPLE
-Safety must work without internet.
+<br>Safety must work without internet.
 GPS works offline. Maps need pre-download.
 Every screen shows: Offline / Last synced / Battery / GPS accuracy.
 
 STEPS
-Step 1 — Maternity Rescue Card (Offline) — DONE ✅
+<br>Step 1 — Maternity Rescue Card (Offline) — DONE ✅
 Step 2 — One-Tap SOS + False-Alarm Cancel — DONE ✅
 Step 3 — Red-Flag Checker + PIN Locked Encrypted Vault + Export/Import — DONE ✅
 Step 4 — Contraction + Movement + Symptom Log — DONE ✅
