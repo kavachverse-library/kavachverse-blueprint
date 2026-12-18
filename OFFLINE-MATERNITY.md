@@ -7,13 +7,13 @@ GPS works offline. Maps need pre-download.
 Every screen shows: Offline / Last synced / Battery / GPS accuracy.
 
 STEPS
-<br>Step 1 — Maternity Rescue Card (Offline) — DONE ✅
-<br>Step 2 — One-Tap SOS + False-Alarm Cancel — DONE ✅
-<br>Step 3 — Red-Flag Checker + PIN Locked Encrypted Vault + Export/Import — DONE ✅
-<br>Step 4 — Contraction + Movement + Symptom Log — DONE ✅
-<br>Step 5 — Birth Plan + Hospital Bag Packet — DONE ✅
-<br>Step 6 — Flight Shield (Sky Shield) — DONE ✅
-<br>Step 7 — Cruise Shield (Deck Shield) — PENDING
+<br>Step 1 — Maternity Rescue Card (Offline)
+<br>Step 2 — One-Tap SOS + False-Alarm Cancel
+<br>Step 3 — Red-Flag Checker + PIN Locked Encrypted Vault + Export/Import
+<br>Step 4 — Contraction + Movement + Symptom Log
+<br>Step 5 — Birth Plan + Hospital Bag Packet
+<br>Step 6 — Flight Shield (Sky Shield)
+<br>Step 7 — Cruise Shield (Deck Shield) — DONE ✅
 <br>Step 8 — Telepathy / Reiki Shield — 
 
 Rest only if needed. No AI / Volunteer / Satellite in Phase 1.
