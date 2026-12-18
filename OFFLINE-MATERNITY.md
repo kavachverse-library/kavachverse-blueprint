@@ -11,9 +11,10 @@ Step 1 — Maternity Rescue Card (Offline) — DONE ✅
 Step 2 — One-Tap SOS + False-Alarm Cancel — DONE ✅
 Step 3 — Red-Flag Checker + PIN Locked Encrypted Vault + Export/Import — DONE ✅
 Step 4 — Contraction + Movement + Symptom Log — DONE ✅
-Step 5 — Birth Plan + Hospital Bag Packet — PENDING
+Step 5 — Birth Plan + Hospital Bag Packet — DONE ✅
 Step 6 — Flight Shield (Sky Shield) — PENDING
 Step 7 — Cruise Shield (Deck Shield) — PENDING
+Step 8 — Telepathy / Reiki Shield — 
 
 Rest only if needed. No AI / Volunteer / Satellite in Phase 1.
 
