@@ -1,0 +1,33 @@
+KAVACHVERSE — OFFLINE + MATERNITY KAVACH
+Step-by-step — Helps someone even with 0% signal
+
+PRINCIPLE
+Safety must work without internet.
+GPS works offline. Maps need pre-download.
+Every screen shows: Offline / Last synced / Battery / GPS accuracy.
+
+STEPS
+Step 1 — Maternity Rescue Card (Offline) — DONE / IN PROGRESS
+Step 2 — One-Tap SOS + False-Alarm Cancel
+Step 3 — Red-Flag Checker (Offline)
+Step 4 — Contraction + Movement + Symptom Log
+Step 5 — Birth Plan + Hospital Bag Packet
+Step 6 — Flight Shield (Sky Shield)
+Step 7 — Cruise Shield (Deck Shield)
+
+Rest only if needed. No AI / Volunteer / Satellite in Phase 1.
+
+STEP 1 — MATERNITY RESCUE CARD
+Shows offline, no login, on lock-screen:
+- Name, Blood Group, Allergies
+- EDD, Weeks Pregnant
+- Doctor + Number, Hospital + Address
+- High-risk notes
+- Emergency Contact 1 + 2
+
+Actions: Call Doctor / Call 112 / Share via SMS / QR / Regional Language
+
+Privacy: Stored on device only. Encrypted. User can delete anytime.
+Medical disclaimer: Tracking and coordination aid, not diagnosis or substitute for professional medical advice.
+
+Status: Tested in North East India — GPS + Compass working.
