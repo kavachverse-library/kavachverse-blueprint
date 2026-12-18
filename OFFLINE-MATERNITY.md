@@ -8,7 +8,7 @@ Every screen shows: Offline / Last synced / Battery / GPS accuracy.
 
 STEPS
 Step 1 — Maternity Rescue Card (Offline) — DONE / IN PROGRESS
-Step 2 — One-Tap SOS + False-Alarm Cancel
+Step 2 — One-Tap SOS + False-Alarm Cancel — DONE / IN PROGRESS
 Step 3 — Red-Flag Checker (Offline)
 Step 4 — Contraction + Movement + Symptom Log
 Step 5 — Birth Plan + Hospital Bag Packet
